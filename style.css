@@ -1,0 +1,145 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+body {
+  background-color: rgb(21, 45, 62);
+}
+
+.container-board {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container-board .header {
+  display: flex;
+  gap: 340px;
+}
+
+.container-instruction {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(5, 5, 35);
+  color: white;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 50px;
+}
+.container-game-over {
+  position: absolute;
+  left: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(180deg, rgb(5, 5, 35), rgb(10, 10, 60));
+  color: white;
+
+  max-width: 600px;
+  margin: auto;
+  margin-top: 80px;
+  padding: 60px 40px;
+
+  border-radius: 20px;
+
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.container-game-over h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  color: #00bfff;
+}
+
+.container-game-over p {
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+.container-game-over h3 {
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.button-start {
+  margin-top: 30px;
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  background: #00bfff;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: bold;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+
+.container-score {
+  display: flex;
+  margin-top: 20px;
+  gap: 60px;
+}
+
+.container-instruction .container-input {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-input input {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  border: 1px solid white;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  padding: 8px 10px;
+  color: white;
+  margin-top: 10px;
+}
+.button-start {
+  cursor: pointer;
+  background-color: #0069d9;
+  border: none;
+  padding: 8px 20px;
+  color: white;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.button-start:hover {
+  background-color: #5d96d4;
+}
+
+.button-start:disabled {
+  background-color: #627f9e;
+}
+
+.hidden {
+  display: none;
+}

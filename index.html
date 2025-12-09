@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container-instruction" id="containerInstruction">
+      <div>
+        <img
+          src="./assets/pythonicon.jpg"
+          width="350px"
+          alt=""
+          style="margin-left: 80px; margin-bottom: 10px"
+        />
+      </div>
+      <h1 id="instructions-heading">Instruksi Singkat Permainan Phytons</h1>
+      <br />
+      <section>
+        <h3>Tujuan Anda:</h3>
+        <br />
+        <p>
+          Tumbuhkan Phyton Anda selama mungkin dengan memakan pelet makanan
+          untuk mencapai skor tertinggi. Skor Anda sama dengan panjang Phyton
+          Anda. Skor awal Anda adalah 6.
+        </p>
+      </section>
+      <br />
+      <br />
+      <section>
+        <h3>Kontrol Pergerakan:</h3>
+        <br />
+        <p>W / Arrow Up : Utara</p>
+        <p>S / Arrow Down : Selatan</p>
+        <p>D / Arrow Right: Timur (Gerakan Awal)</p>
+        <p>A / Arrow Left: Barat</p>
+        <br />
+
+        <div class="container-input">
+          <label for="name">Nama : </label>
+          <input id="nameInput" type="text" placeholder="Masukkan nama anda" />
+          <div>
+            <button
+              type="submit"
+              class="button-start"
+              id="buttonStart"
+              disabled
+            >
+              Mulai
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="container-game-over hidden" id="gameOver">
+      <h1>Game Over</h1>
+      <p>Apakah kamu mau main lagi ?</p>
+      <br />
+      <h3>Score: <span id="scoreGameOver"></span></h3>
+      <h3>height Score: <span id="heightScoreGameOver"></span></h3>
+      <button type="submit" class="button-start" id="buttonResume">
+        Resume
+      </button>
+    </div>
+    <div class="container-board hidden" id="gameBoard">
+      <div class="header">
+        <h1 id="textScore"></h1>
+        <h1>Pythons</h1>
+        <h1>Time : <span id="textTime"></span></h1>
+      </div>
+      <div class="container-canvas">
+        <canvas
+          id="canvas"
+          width="960"
+          height="600"
+          style="border: 1px solid"
+        ></canvas>
+      </div>
+
+      <div class="rewind" style="display: flex; flex-direction: column">
+        <div id="container-slider" class="hidden">
+          <input
+            required
+            value="1"
+            type="range"
+            id="sliderRewind"
+            style="width: 450px"
+          />
+          <h3 style="text-align: center" id="textRewindValue"></h3>
+        </div>
+        <div
+          style="gap: 10px; margin: auto"
+          class="hidden"
+          id="containerStartRewind"
+        >
+          <button
+            id="start-rewind"
+            style="
+              cursor: pointer;
+              outline: none;
+              border: none;
+              background-color: rgb(207, 142, 21);
+              width: fit-content;
+              padding: 5px 15px;
+              color: white;
+              border-radius: 20px;
+            "
+          >
+            Rewind
+          </button>
+          <button
+            id="cancel-rewind"
+            style="
+              cursor: pointer;
+              outline: none;
+              border: none;
+              background-color: rgb(32, 32, 112);
+              width: fit-content;
+              padding: 5px 15px;
+              color: white;
+              border-radius: 20px;
+            "
+          >
+            Cancel
+          </button>
+        </div>
+        <div style="gap: 10px; margin: auto">
+          <button
+            id="button-rewind"
+            style="
+              cursor: pointer;
+              outline: none;
+              border: none;
+              background-color: rgb(207, 142, 21);
+              width: fit-content;
+              padding: 5px 15px;
+              color: white;
+              border-radius: 20px;
+            "
+          >
+            Rewind
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="game.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
